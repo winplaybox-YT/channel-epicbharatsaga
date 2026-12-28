@@ -1,0 +1,3441 @@
+{
+  "sha": "e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
+  "fixture": [
+    {
+      "channel": "epicbharatsaga",
+      "posts": [
+        {
+          "n": 1,
+          "date": {
+            "value": "2026-11-10"
+          },
+          "dayNumber": {
+            "value": 1
+          },
+          "postNumber": {
+            "value": 1
+          },
+          "slotTimeISO": {
+            "value": "2026-11-10T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka pehla avatar: Matsya 🙏 | EP 01 #shorts",
+              "description": "VISHNU SEASON · EP 01/10 — MATSYA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "matsya",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 01 — Matsya 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 2,
+          "date": {
+            "value": "2026-11-11"
+          },
+          "dayNumber": {
+            "value": 2
+          },
+          "postNumber": {
+            "value": 2
+          },
+          "slotTimeISO": {
+            "value": "2026-11-11T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka doosra avatar: Kurma 🙏 | EP 02 #shorts",
+              "description": "VISHNU SEASON · EP 02/10 — KURMA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "kurma",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 02 — Kurma 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 3,
+          "date": {
+            "value": "2026-11-12"
+          },
+          "dayNumber": {
+            "value": 3
+          },
+          "postNumber": {
+            "value": 3
+          },
+          "slotTimeISO": {
+            "value": "2026-11-12T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka teesra avatar: Varaha 🙏 | EP 03 #shorts",
+              "description": "VISHNU SEASON · EP 03/10 — VARAHA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "varaha",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 03 — Varaha 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 4,
+          "date": {
+            "value": "2026-11-13"
+          },
+          "dayNumber": {
+            "value": 4
+          },
+          "postNumber": {
+            "value": 4
+          },
+          "slotTimeISO": {
+            "value": "2026-11-13T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka chautha avatar: Narasimha 🙏 | EP 04 #shorts",
+              "description": "VISHNU SEASON · EP 04/10 — NARASIMHA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "narasimha",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 04 — Narasimha 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 5,
+          "date": {
+            "value": "2026-11-14"
+          },
+          "dayNumber": {
+            "value": 5
+          },
+          "postNumber": {
+            "value": 5
+          },
+          "slotTimeISO": {
+            "value": "2026-11-14T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka paanchva avatar: Vamana 🙏 | EP 05 #shorts",
+              "description": "VISHNU SEASON · EP 05/10 — VAMANA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "vamana",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 05 — Vamana 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 6,
+          "date": {
+            "value": "2026-11-15"
+          },
+          "dayNumber": {
+            "value": 6
+          },
+          "postNumber": {
+            "value": 6
+          },
+          "slotTimeISO": {
+            "value": "2026-11-15T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka chhatha avatar: Parashurama 🙏 | EP 06 #shorts",
+              "description": "VISHNU SEASON · EP 06/10 — PARASHURAMA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "parashurama",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 06 — Parashurama 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 7,
+          "date": {
+            "value": "2026-11-16"
+          },
+          "dayNumber": {
+            "value": 7
+          },
+          "postNumber": {
+            "value": 7
+          },
+          "slotTimeISO": {
+            "value": "2026-11-16T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka saatva avatar: Rama 🙏 | EP 07 #shorts",
+              "description": "VISHNU SEASON · EP 07/10 — RAMA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "rama",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 07 — Rama 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 8,
+          "date": {
+            "value": "2026-11-17"
+          },
+          "dayNumber": {
+            "value": 8
+          },
+          "postNumber": {
+            "value": 8
+          },
+          "slotTimeISO": {
+            "value": "2026-11-17T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka aathva avatar: Krishna 🙏 | EP 08 #shorts",
+              "description": "VISHNU SEASON · EP 08/10 — KRISHNA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "krishna",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 08 — Krishna 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 9,
+          "date": {
+            "value": "2026-11-18"
+          },
+          "dayNumber": {
+            "value": 9
+          },
+          "postNumber": {
+            "value": 9
+          },
+          "slotTimeISO": {
+            "value": "2026-11-18T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka nauva avatar: Buddha 🙏 | EP 09 #shorts",
+              "description": "VISHNU SEASON · EP 09/10 — BUDDHA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "buddha",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 09 — Buddha 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 10,
+          "date": {
+            "value": "2026-11-19"
+          },
+          "dayNumber": {
+            "value": 10
+          },
+          "postNumber": {
+            "value": 10
+          },
+          "slotTimeISO": {
+            "value": "2026-11-19T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ka dasva avatar: Kalki 🙏 | EP 10 #shorts",
+              "description": "VISHNU SEASON · EP 10/10 — KALKI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "kalki",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "VISHNU SEASON · EP 10 — Kalki 🙏\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 11,
+          "date": {
+            "value": "2026-11-20"
+          },
+          "dayNumber": {
+            "value": 11
+          },
+          "postNumber": {
+            "value": 11
+          },
+          "slotTimeISO": {
+            "value": "2026-11-20T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Neelkanth 🙏 | SHIV EP 01 #shorts",
+              "description": "SHIV SEASON · EP 01/10 — NEELKANTH\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "neelkanth",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 01 — Neelkanth 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 12,
+          "date": {
+            "value": "2026-11-21"
+          },
+          "dayNumber": {
+            "value": 12
+          },
+          "postNumber": {
+            "value": 12
+          },
+          "slotTimeISO": {
+            "value": "2026-11-21T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Sati 🙏 | SHIV EP 02 #shorts",
+              "description": "SHIV SEASON · EP 02/10 — SATI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "sati",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 02 — Sati 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 13,
+          "date": {
+            "value": "2026-11-22"
+          },
+          "dayNumber": {
+            "value": 13
+          },
+          "postNumber": {
+            "value": 13
+          },
+          "slotTimeISO": {
+            "value": "2026-11-22T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Gangadhar 🙏 | SHIV EP 03 #shorts",
+              "description": "SHIV SEASON · EP 03/10 — GANGADHAR\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "gangadhar",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 03 — Gangadhar 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "indian-miniature-painting"
+          }
+        },
+        {
+          "n": 14,
+          "date": {
+            "value": "2026-11-23"
+          },
+          "dayNumber": {
+            "value": 14
+          },
+          "postNumber": {
+            "value": 14
+          },
+          "slotTimeISO": {
+            "value": "2026-11-23T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Ardhanarishwar 🙏 | SHIV EP 04 #shorts",
+              "description": "SHIV SEASON · EP 04/10 — ARDHANARISHWAR\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "ardhanarishwar",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 04 — Ardhanarishwar 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "golden-hour"
+          }
+        },
+        {
+          "n": 15,
+          "date": {
+            "value": "2026-11-24"
+          },
+          "dayNumber": {
+            "value": 15
+          },
+          "postNumber": {
+            "value": 15
+          },
+          "slotTimeISO": {
+            "value": "2026-11-24T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Jyotirlinga 🙏 | SHIV EP 05 #shorts",
+              "description": "SHIV SEASON · EP 05/10 — JYOTIRLINGA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "jyotirlinga",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 05 — Jyotirlinga 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 16,
+          "date": {
+            "value": "2026-11-25"
+          },
+          "dayNumber": {
+            "value": 16
+          },
+          "postNumber": {
+            "value": 16
+          },
+          "slotTimeISO": {
+            "value": "2026-11-25T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Tripurari 🙏 | SHIV EP 06 #shorts",
+              "description": "SHIV SEASON · EP 06/10 — TRIPURARI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "tripurari",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 06 — Tripurari 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "pichwai-night"
+          }
+        },
+        {
+          "n": 17,
+          "date": {
+            "value": "2026-11-26"
+          },
+          "dayNumber": {
+            "value": 17
+          },
+          "postNumber": {
+            "value": 17
+          },
+          "slotTimeISO": {
+            "value": "2026-11-26T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Markandeya 🙏 | SHIV EP 07 #shorts",
+              "description": "SHIV SEASON · EP 07/10 — MARKANDEYA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "markandeya",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 07 — Markandeya 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "temple-mural"
+          }
+        },
+        {
+          "n": 18,
+          "date": {
+            "value": "2026-11-27"
+          },
+          "dayNumber": {
+            "value": 18
+          },
+          "postNumber": {
+            "value": 18
+          },
+          "slotTimeISO": {
+            "value": "2026-11-27T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Kirat Arjun 🙏 | SHIV EP 08 #shorts",
+              "description": "SHIV SEASON · EP 08/10 — KIRAT ARJUN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "kirat arjun",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 08 — Kirat Arjun 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "error": "EpicBharatSaga EP18 (Mahadev 8: KIRAT ARJUN) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 19,
+          "date": {
+            "value": "2026-11-28"
+          },
+          "dayNumber": {
+            "value": 19
+          },
+          "postNumber": {
+            "value": 19
+          },
+          "slotTimeISO": {
+            "value": "2026-11-28T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Ravan Aur Kailash 🙏 | SHIV EP 09 #shorts",
+              "description": "SHIV SEASON · EP 09/10 — RAVAN AUR KAILASH\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "ravan aur kailash",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 09 — Ravan Aur Kailash 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "error": "EpicBharatSaga EP19 (Mahadev 9: RAVAN AUR KAILASH) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 20,
+          "date": {
+            "value": "2026-11-29"
+          },
+          "dayNumber": {
+            "value": 20
+          },
+          "postNumber": {
+            "value": 20
+          },
+          "slotTimeISO": {
+            "value": "2026-11-29T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Mahadev: Nandi 🙏 | SHIV EP 10 #shorts",
+              "description": "SHIV SEASON · EP 10/10 — NANDI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #mahadev #shiva #harharmahadev #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "shiva",
+                "mahadev",
+                "shiv puran",
+                "nandi",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "SHIV SEASON · EP 10 — Nandi 🙏\n#sanatandharma #mahadev #shiva #harharmahadev #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "error": "EpicBharatSaga EP20 (Mahadev 10: NANDI) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 21,
+          "date": {
+            "value": "2026-11-30"
+          },
+          "dayNumber": {
+            "value": 21
+          },
+          "postNumber": {
+            "value": 21
+          },
+          "slotTimeISO": {
+            "value": "2026-11-30T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Ganesh Janm 🙏 | GANESH EP 01 #shorts",
+              "description": "GANESH SEASON · EP 01/8 — GANESH JANM\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "ganesh janm",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 01 — Ganesh Janm 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "golden-hour"
+          }
+        },
+        {
+          "n": 22,
+          "date": {
+            "value": "2026-12-01"
+          },
+          "dayNumber": {
+            "value": 22
+          },
+          "postNumber": {
+            "value": 22
+          },
+          "slotTimeISO": {
+            "value": "2026-12-01T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Gajmukh 🙏 | GANESH EP 02 #shorts",
+              "description": "GANESH SEASON · EP 02/8 — GAJMUKH\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "gajmukh",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 02 — Gajmukh 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 23,
+          "date": {
+            "value": "2026-12-02"
+          },
+          "dayNumber": {
+            "value": 23
+          },
+          "postNumber": {
+            "value": 23
+          },
+          "slotTimeISO": {
+            "value": "2026-12-02T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Parikrama 🙏 | GANESH EP 03 #shorts",
+              "description": "GANESH SEASON · EP 03/8 — PARIKRAMA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "parikrama",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 03 — Parikrama 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "pichwai-night"
+          }
+        },
+        {
+          "n": 24,
+          "date": {
+            "value": "2026-12-03"
+          },
+          "dayNumber": {
+            "value": 24
+          },
+          "postNumber": {
+            "value": 24
+          },
+          "slotTimeISO": {
+            "value": "2026-12-03T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Mooshak 🙏 | GANESH EP 04 #shorts",
+              "description": "GANESH SEASON · EP 04/8 — MOOSHAK\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "mooshak",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 04 — Mooshak 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "temple-mural"
+          }
+        },
+        {
+          "n": 25,
+          "date": {
+            "value": "2026-12-04"
+          },
+          "dayNumber": {
+            "value": 25
+          },
+          "postNumber": {
+            "value": 25
+          },
+          "slotTimeISO": {
+            "value": "2026-12-04T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Chandra Shraap 🙏 | GANESH EP 05 #shorts",
+              "description": "GANESH SEASON · EP 05/8 — CHANDRA SHRAAP\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "chandra shraap",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 05 — Chandra Shraap 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 26,
+          "date": {
+            "value": "2026-12-05"
+          },
+          "dayNumber": {
+            "value": 26
+          },
+          "postNumber": {
+            "value": 26
+          },
+          "slotTimeISO": {
+            "value": "2026-12-05T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Mahabharat Ke Lekhak 🙏 | GANESH EP 06 #shorts",
+              "description": "GANESH SEASON · EP 06/8 — MAHABHARAT KE LEKHAK\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "mahabharat ke lekhak",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 06 — Mahabharat Ke Lekhak 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "kalighat-pat"
+          }
+        },
+        {
+          "n": 27,
+          "date": {
+            "value": "2026-12-06"
+          },
+          "dayNumber": {
+            "value": 27
+          },
+          "postNumber": {
+            "value": 27
+          },
+          "slotTimeISO": {
+            "value": "2026-12-06T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Ekdant 🙏 | GANESH EP 07 #shorts",
+              "description": "GANESH SEASON · EP 07/8 — EKDANT\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "ekdant",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 07 — Ekdant 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "indian-miniature-painting"
+          }
+        },
+        {
+          "n": 28,
+          "date": {
+            "value": "2026-12-07"
+          },
+          "dayNumber": {
+            "value": 28
+          },
+          "postNumber": {
+            "value": 28
+          },
+          "slotTimeISO": {
+            "value": "2026-12-07T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh: Vighnaharta 🙏 | GANESH EP 08 #shorts",
+              "description": "GANESH SEASON · EP 08/8 — VIGHNAHARTA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "vighnaharta",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "GANESH SEASON · EP 08 — Vighnaharta 🙏\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "golden-hour"
+          }
+        },
+        {
+          "n": 29,
+          "date": {
+            "value": "2026-12-08"
+          },
+          "dayNumber": {
+            "value": 29
+          },
+          "postNumber": {
+            "value": 29
+          },
+          "slotTimeISO": {
+            "value": "2026-12-08T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Shailputri 🙏 | DEVI EP 01 #shorts",
+              "description": "DEVI SEASON · EP 01/10 — SHAILPUTRI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "shailputri",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 01 — Shailputri 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 30,
+          "date": {
+            "value": "2026-12-09"
+          },
+          "dayNumber": {
+            "value": 30
+          },
+          "postNumber": {
+            "value": 30
+          },
+          "slotTimeISO": {
+            "value": "2026-12-09T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Brahmacharini 🙏 | DEVI EP 02 #shorts",
+              "description": "DEVI SEASON · EP 02/10 — BRAHMACHARINI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "brahmacharini",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 02 — Brahmacharini 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "pichwai-night"
+          }
+        },
+        {
+          "n": 31,
+          "date": {
+            "value": "2026-12-10"
+          },
+          "dayNumber": {
+            "value": 31
+          },
+          "postNumber": {
+            "value": 31
+          },
+          "slotTimeISO": {
+            "value": "2026-12-10T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Chandraghanta 🙏 | DEVI EP 03 #shorts",
+              "description": "DEVI SEASON · EP 03/10 — CHANDRAGHANTA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "chandraghanta",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 03 — Chandraghanta 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "temple-mural"
+          }
+        },
+        {
+          "n": 32,
+          "date": {
+            "value": "2026-12-11"
+          },
+          "dayNumber": {
+            "value": 32
+          },
+          "postNumber": {
+            "value": 32
+          },
+          "slotTimeISO": {
+            "value": "2026-12-11T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Kushmanda 🙏 | DEVI EP 04 #shorts",
+              "description": "DEVI SEASON · EP 04/10 — KUSHMANDA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "kushmanda",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 04 — Kushmanda 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 33,
+          "date": {
+            "value": "2026-12-12"
+          },
+          "dayNumber": {
+            "value": 33
+          },
+          "postNumber": {
+            "value": 33
+          },
+          "slotTimeISO": {
+            "value": "2026-12-12T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Skandamata 🙏 | DEVI EP 05 #shorts",
+              "description": "DEVI SEASON · EP 05/10 — SKANDAMATA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "skandamata",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 05 — Skandamata 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "kalighat-pat"
+          }
+        },
+        {
+          "n": 34,
+          "date": {
+            "value": "2026-12-13"
+          },
+          "dayNumber": {
+            "value": 34
+          },
+          "postNumber": {
+            "value": 34
+          },
+          "slotTimeISO": {
+            "value": "2026-12-13T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Katyayani 🙏 | DEVI EP 06 #shorts",
+              "description": "DEVI SEASON · EP 06/10 — KATYAYANI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "katyayani",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 06 — Katyayani 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "indian-miniature-painting"
+          }
+        },
+        {
+          "n": 35,
+          "date": {
+            "value": "2026-12-14"
+          },
+          "dayNumber": {
+            "value": 35
+          },
+          "postNumber": {
+            "value": 35
+          },
+          "slotTimeISO": {
+            "value": "2026-12-14T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Kaalratri 🙏 | DEVI EP 07 #shorts",
+              "description": "DEVI SEASON · EP 07/10 — KAALRATRI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "kaalratri",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 07 — Kaalratri 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "golden-hour"
+          }
+        },
+        {
+          "n": 36,
+          "date": {
+            "value": "2026-12-15"
+          },
+          "dayNumber": {
+            "value": 36
+          },
+          "postNumber": {
+            "value": 36
+          },
+          "slotTimeISO": {
+            "value": "2026-12-15T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Mahagauri 🙏 | DEVI EP 08 #shorts",
+              "description": "DEVI SEASON · EP 08/10 — MAHAGAURI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "mahagauri",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 08 — Mahagauri 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 37,
+          "date": {
+            "value": "2026-12-16"
+          },
+          "dayNumber": {
+            "value": 37
+          },
+          "postNumber": {
+            "value": 37
+          },
+          "slotTimeISO": {
+            "value": "2026-12-16T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Siddhidatri 🙏 | DEVI EP 09 #shorts",
+              "description": "DEVI SEASON · EP 09/10 — SIDDHIDATRI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "siddhidatri",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 09 — Siddhidatri 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "pichwai-night"
+          }
+        },
+        {
+          "n": 38,
+          "date": {
+            "value": "2026-12-17"
+          },
+          "dayNumber": {
+            "value": 38
+          },
+          "postNumber": {
+            "value": 38
+          },
+          "slotTimeISO": {
+            "value": "2026-12-17T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga: Mahishasur Mardini 🙏 | DEVI EP 10 #shorts",
+              "description": "DEVI SEASON · EP 10/10 — MAHISHASUR MARDINI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "mahishasur mardini",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "DEVI SEASON · EP 10 — Mahishasur Mardini 🙏\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "temple-mural"
+          }
+        },
+        {
+          "n": 39,
+          "date": {
+            "value": "2026-12-18"
+          },
+          "dayNumber": {
+            "value": 39
+          },
+          "postNumber": {
+            "value": 39
+          },
+          "slotTimeISO": {
+            "value": "2026-12-18T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Baal Hanuman 🙏 | HANUMAN EP 01 #shorts",
+              "description": "HANUMAN SEASON · EP 01/10 — BAAL HANUMAN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "baal hanuman",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 01 — Baal Hanuman 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 40,
+          "date": {
+            "value": "2026-12-19"
+          },
+          "dayNumber": {
+            "value": 40
+          },
+          "postNumber": {
+            "value": 40
+          },
+          "slotTimeISO": {
+            "value": "2026-12-19T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Surya Aur Hanuman 🙏 | HANUMAN EP 02 #shorts",
+              "description": "HANUMAN SEASON · EP 02/10 — SURYA AUR HANUMAN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "surya aur hanuman",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 02 — Surya Aur Hanuman 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "kalighat-pat"
+          }
+        },
+        {
+          "n": 41,
+          "date": {
+            "value": "2026-12-20"
+          },
+          "dayNumber": {
+            "value": 41
+          },
+          "postNumber": {
+            "value": 41
+          },
+          "slotTimeISO": {
+            "value": "2026-12-20T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Ram Milan 🙏 | HANUMAN EP 03 #shorts",
+              "description": "HANUMAN SEASON · EP 03/10 — RAM MILAN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "ram milan",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 03 — Ram Milan 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "indian-miniature-painting"
+          }
+        },
+        {
+          "n": 42,
+          "date": {
+            "value": "2026-12-21"
+          },
+          "dayNumber": {
+            "value": 42
+          },
+          "postNumber": {
+            "value": 42
+          },
+          "slotTimeISO": {
+            "value": "2026-12-21T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Samudra Laanghna 🙏 | HANUMAN EP 04 #shorts",
+              "description": "HANUMAN SEASON · EP 04/10 — SAMUDRA LAANGHNA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "samudra laanghna",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 04 — Samudra Laanghna 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "golden-hour"
+          }
+        },
+        {
+          "n": 43,
+          "date": {
+            "value": "2026-12-22"
+          },
+          "dayNumber": {
+            "value": 43
+          },
+          "postNumber": {
+            "value": 43
+          },
+          "slotTimeISO": {
+            "value": "2026-12-22T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Lanka Dahan 🙏 | HANUMAN EP 05 #shorts",
+              "description": "HANUMAN SEASON · EP 05/10 — LANKA DAHAN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "lanka dahan",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 05 — Lanka Dahan 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 44,
+          "date": {
+            "value": "2026-12-23"
+          },
+          "dayNumber": {
+            "value": 44
+          },
+          "postNumber": {
+            "value": 44
+          },
+          "slotTimeISO": {
+            "value": "2026-12-23T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Sanjeevani 🙏 | HANUMAN EP 06 #shorts",
+              "description": "HANUMAN SEASON · EP 06/10 — SANJEEVANI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "sanjeevani",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 06 — Sanjeevani 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "pichwai-night"
+          }
+        },
+        {
+          "n": 45,
+          "date": {
+            "value": "2026-12-24"
+          },
+          "dayNumber": {
+            "value": 45
+          },
+          "postNumber": {
+            "value": 45
+          },
+          "slotTimeISO": {
+            "value": "2026-12-24T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Panchmukhi 🙏 | HANUMAN EP 07 #shorts",
+              "description": "HANUMAN SEASON · EP 07/10 — PANCHMUKHI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "panchmukhi",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 07 — Panchmukhi 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "temple-mural"
+          }
+        },
+        {
+          "n": 46,
+          "date": {
+            "value": "2026-12-25"
+          },
+          "dayNumber": {
+            "value": 46
+          },
+          "postNumber": {
+            "value": 46
+          },
+          "slotTimeISO": {
+            "value": "2026-12-25T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Bheem Aur Hanuman 🙏 | HANUMAN EP 08 #shorts",
+              "description": "HANUMAN SEASON · EP 08/10 — BHEEM AUR HANUMAN\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "bheem aur hanuman",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 08 — Bheem Aur Hanuman 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "tanjore-gold"
+          }
+        },
+        {
+          "n": 47,
+          "date": {
+            "value": "2026-12-26"
+          },
+          "dayNumber": {
+            "value": 47
+          },
+          "postNumber": {
+            "value": 47
+          },
+          "slotTimeISO": {
+            "value": "2026-12-26T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Chiranjeevi 🙏 | HANUMAN EP 09 #shorts",
+              "description": "HANUMAN SEASON · EP 09/10 — CHIRANJEEVI\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "chiranjeevi",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 09 — Chiranjeevi 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "kalighat-pat"
+          }
+        },
+        {
+          "n": 48,
+          "date": {
+            "value": "2026-12-27"
+          },
+          "dayNumber": {
+            "value": 48
+          },
+          "postNumber": {
+            "value": 48
+          },
+          "slotTimeISO": {
+            "value": "2026-12-27T13:30:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman: Hanuman Chalisa 🙏 | HANUMAN EP 10 #shorts",
+              "description": "HANUMAN SEASON · EP 10/10 — HANUMAN CHALISA\nSanatan Dharma ki kahaniyaan, roz ek naya episode.\n\nSubscribe @EpicBharatSaga\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #shorts",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "hanuman chalisa",
+                "hindu mythology",
+                "epic bharat saga",
+                "shorts"
+              ],
+              "caption": "HANUMAN SEASON · EP 10 — Hanuman Chalisa 🙏\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": "indian-miniature-painting"
+          }
+        },
+        {
+          "n": 49,
+          "date": {
+            "value": "2026-12-28"
+          },
+          "dayNumber": {
+            "value": 49
+          },
+          "postNumber": {
+            "value": 49
+          },
+          "slotTimeISO": {
+            "value": "2026-12-28T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP49: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP49 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 50,
+          "date": {
+            "value": "2026-12-29"
+          },
+          "dayNumber": {
+            "value": 50
+          },
+          "postNumber": {
+            "value": 50
+          },
+          "slotTimeISO": {
+            "value": "2026-12-29T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP50: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP50 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 51,
+          "date": {
+            "value": "2026-12-30"
+          },
+          "dayNumber": {
+            "value": 51
+          },
+          "postNumber": {
+            "value": 51
+          },
+          "slotTimeISO": {
+            "value": "2026-12-30T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP51: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP51 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 52,
+          "date": {
+            "value": "2026-12-31"
+          },
+          "dayNumber": {
+            "value": 52
+          },
+          "postNumber": {
+            "value": 52
+          },
+          "slotTimeISO": {
+            "value": "2026-12-31T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP52: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP52 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 53,
+          "date": {
+            "value": "2027-01-01"
+          },
+          "dayNumber": {
+            "value": 53
+          },
+          "postNumber": {
+            "value": 53
+          },
+          "slotTimeISO": {
+            "value": "2027-01-01T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP53: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP53 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 54,
+          "date": {
+            "value": "2027-01-02"
+          },
+          "dayNumber": {
+            "value": 54
+          },
+          "postNumber": {
+            "value": 54
+          },
+          "slotTimeISO": {
+            "value": "2027-01-02T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP54: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP54 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 55,
+          "date": {
+            "value": "2027-01-03"
+          },
+          "dayNumber": {
+            "value": 55
+          },
+          "postNumber": {
+            "value": 55
+          },
+          "slotTimeISO": {
+            "value": "2027-01-03T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP55: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP55 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 56,
+          "date": {
+            "value": "2027-01-04"
+          },
+          "dayNumber": {
+            "value": 56
+          },
+          "postNumber": {
+            "value": 56
+          },
+          "slotTimeISO": {
+            "value": "2027-01-04T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP56: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP56 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 57,
+          "date": {
+            "value": "2027-01-05"
+          },
+          "dayNumber": {
+            "value": 57
+          },
+          "postNumber": {
+            "value": 57
+          },
+          "slotTimeISO": {
+            "value": "2027-01-05T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP57: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP57 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 58,
+          "date": {
+            "value": "2027-01-06"
+          },
+          "dayNumber": {
+            "value": 58
+          },
+          "postNumber": {
+            "value": 58
+          },
+          "slotTimeISO": {
+            "value": "2027-01-06T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP58: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP58 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 59,
+          "date": {
+            "value": "2027-01-07"
+          },
+          "dayNumber": {
+            "value": 59
+          },
+          "postNumber": {
+            "value": 59
+          },
+          "slotTimeISO": {
+            "value": "2027-01-07T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP59: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP59 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 60,
+          "date": {
+            "value": "2027-01-08"
+          },
+          "dayNumber": {
+            "value": 60
+          },
+          "postNumber": {
+            "value": 60
+          },
+          "slotTimeISO": {
+            "value": "2027-01-08T13:30:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP60: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP60 (no season planned) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        }
+      ]
+    },
+    {
+      "channel": "ebs-season-long",
+      "posts": [
+        {
+          "n": 1,
+          "date": {
+            "value": "2026-11-15"
+          },
+          "dayNumber": {
+            "value": 1
+          },
+          "postNumber": {
+            "value": 1
+          },
+          "slotTimeISO": {
+            "value": "2026-11-15T06:00:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Vishnu ke 10 Avatar — Poori Kahani | Dashavatar Story in Hindi | Epic Bharat Saga",
+              "description": "Vishnu Season ki saari kahaniyaan, shuru se ant tak, ek hi video mein.\n\nIs video mein:\n01. Matsya\n02. Kurma\n03. Varaha\n04. Narasimha\n05. Vamana\n06. Parashurama\n07. Rama\n08. Krishna\n09. Buddha\n10. Kalki\n\nHar kahani Puranon, Valmiki Ramayan aur Mahabharat par aadharit hai.\nComment mein batayiye: aapki favourite kahani kaunsi hai? 🙏\nRoz ek naya episode Shorts pe — subscribe @EpicBharatSaga\n\n#sanatandharma #vishnu #dashavatar #hindumythology #hindumythology #sanatandharma #epicbharatsaga",
+              "tags": [
+                "sanatan dharma",
+                "vishnu",
+                "dashavatar",
+                "bhagavata purana",
+                "hindu mythology",
+                "puranic stories",
+                "kahani",
+                "epic bharat saga",
+                "matsya",
+                "kurma",
+                "varaha",
+                "narasimha",
+                "vamana",
+                "parashurama",
+                "rama",
+                "krishna",
+                "buddha",
+                "kalki"
+              ],
+              "caption": "Vishnu Season — poori kahani 🙏 Pehli kahani yahan, baaki sab YouTube pe!\n#sanatandharma #vishnu #dashavatar #hindumythology #reels",
+              "teaser": {
+                "start": 8,
+                "length": 38,
+                "banner": "Poori kahani YouTube pe",
+                "crop": {
+                  "w": 608,
+                  "x": 656
+                }
+              },
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 2,
+          "date": {
+            "value": "2026-11-29"
+          },
+          "dayNumber": {
+            "value": 2
+          },
+          "postNumber": {
+            "value": 2
+          },
+          "slotTimeISO": {
+            "value": "2026-11-29T06:00:00.000Z"
+          },
+          "meta": {
+            "error": "EpicBharatSaga EP18 (Mahadev 8: KIRAT ARJUN) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          },
+          "look": {
+            "error": "EpicBharatSaga EP18 (Mahadev 8: KIRAT ARJUN) is not written yet in content/epicbharatsaga/vishnu-season.ts"
+          }
+        },
+        {
+          "n": 3,
+          "date": {
+            "value": "2026-12-13"
+          },
+          "dayNumber": {
+            "value": 3
+          },
+          "postNumber": {
+            "value": 3
+          },
+          "slotTimeISO": {
+            "value": "2026-12-13T06:00:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Ganesh ki 8 Kahaniyaan — Poori Kahani Ek Video Mein | Ganesh Season | Epic Bharat Saga",
+              "description": "Ganesh Season ki saari kahaniyaan, shuru se ant tak, ek hi video mein.\n\nIs video mein:\n01. Ganesh Janm\n02. Gajmukh\n03. Parikrama\n04. Mooshak\n05. Chandra Shraap\n06. Mahabharat Ke Lekhak\n07. Ekdant\n08. Vighnaharta\n\nHar kahani Puranon, Valmiki Ramayan aur Mahabharat par aadharit hai.\nComment mein batayiye: aapki favourite kahani kaunsi hai? 🙏\nRoz ek naya episode Shorts pe — subscribe @EpicBharatSaga\n\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #hindumythology #sanatandharma #epicbharatsaga",
+              "tags": [
+                "sanatan dharma",
+                "ganesh",
+                "ganpati",
+                "ganesh puran",
+                "hindu mythology",
+                "puranic stories",
+                "kahani",
+                "epic bharat saga",
+                "ganesh janm",
+                "gajmukh",
+                "parikrama",
+                "mooshak",
+                "chandra shraap",
+                "mahabharat ke lekhak",
+                "ekdant",
+                "vighnaharta"
+              ],
+              "caption": "Ganesh Season — poori kahani 🙏 Pehli kahani yahan, baaki sab YouTube pe!\n#sanatandharma #ganesh #ganpatibappa #vighnaharta #reels",
+              "teaser": {
+                "start": 7,
+                "length": 39.5,
+                "banner": "Poori kahani YouTube pe",
+                "crop": {
+                  "w": 608,
+                  "x": 656
+                }
+              },
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 4,
+          "date": {
+            "value": "2026-12-20"
+          },
+          "dayNumber": {
+            "value": 4
+          },
+          "postNumber": {
+            "value": 4
+          },
+          "slotTimeISO": {
+            "value": "2026-12-20T06:00:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Maa Durga ki 10 Kahaniyaan — Poori Kahani Ek Video Mein | Devi Season | Epic Bharat Saga",
+              "description": "Devi Season ki saari kahaniyaan, shuru se ant tak, ek hi video mein.\n\nIs video mein:\n01. Shailputri\n02. Brahmacharini\n03. Chandraghanta\n04. Kushmanda\n05. Skandamata\n06. Katyayani\n07. Kaalratri\n08. Mahagauri\n09. Siddhidatri\n10. Mahishasur Mardini\n\nHar kahani Puranon, Valmiki Ramayan aur Mahabharat par aadharit hai.\nComment mein batayiye: aapki favourite kahani kaunsi hai? 🙏\nRoz ek naya episode Shorts pe — subscribe @EpicBharatSaga\n\n#sanatandharma #maadurga #navdurga #jaimatadi #hindumythology #sanatandharma #epicbharatsaga",
+              "tags": [
+                "sanatan dharma",
+                "durga",
+                "navdurga",
+                "devi mahatmya",
+                "hindu mythology",
+                "puranic stories",
+                "kahani",
+                "epic bharat saga",
+                "shailputri",
+                "brahmacharini",
+                "chandraghanta",
+                "kushmanda",
+                "skandamata",
+                "katyayani",
+                "kaalratri",
+                "mahagauri",
+                "siddhidatri",
+                "mahishasur mardini"
+              ],
+              "caption": "Devi Season — poori kahani 🙏 Pehli kahani yahan, baaki sab YouTube pe!\n#sanatandharma #maadurga #navdurga #jaimatadi #reels",
+              "teaser": {
+                "start": 7,
+                "length": 38,
+                "banner": "Poori kahani YouTube pe",
+                "crop": {
+                  "w": 608,
+                  "x": 656
+                }
+              },
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 5,
+          "date": {
+            "value": "2027-01-03"
+          },
+          "dayNumber": {
+            "value": 5
+          },
+          "postNumber": {
+            "value": 5
+          },
+          "slotTimeISO": {
+            "value": "2027-01-03T06:00:00.000Z"
+          },
+          "meta": {
+            "value": {
+              "title": "Hanuman ki 10 Kahaniyaan — Poori Kahani Ek Video Mein | Hanuman Season | Epic Bharat Saga",
+              "description": "Hanuman Season ki saari kahaniyaan, shuru se ant tak, ek hi video mein.\n\nIs video mein:\n01. Baal Hanuman\n02. Surya Aur Hanuman\n03. Ram Milan\n04. Samudra Laanghna\n05. Lanka Dahan\n06. Sanjeevani\n07. Panchmukhi\n08. Bheem Aur Hanuman\n09. Chiranjeevi\n10. Hanuman Chalisa\n\nHar kahani Puranon, Valmiki Ramayan aur Mahabharat par aadharit hai.\nComment mein batayiye: aapki favourite kahani kaunsi hai? 🙏\nRoz ek naya episode Shorts pe — subscribe @EpicBharatSaga\n\n#sanatandharma #hanuman #jaibajrangbali #ramayan #hindumythology #sanatandharma #epicbharatsaga",
+              "tags": [
+                "sanatan dharma",
+                "hanuman",
+                "bajrangbali",
+                "ramayana",
+                "hindu mythology",
+                "puranic stories",
+                "kahani",
+                "epic bharat saga",
+                "baal hanuman",
+                "surya aur hanuman",
+                "ram milan",
+                "samudra laanghna",
+                "lanka dahan",
+                "sanjeevani",
+                "panchmukhi",
+                "bheem aur hanuman",
+                "chiranjeevi",
+                "hanuman chalisa"
+              ],
+              "caption": "Hanuman Season — poori kahani 🙏 Pehli kahani yahan, baaki sab YouTube pe!\n#sanatandharma #hanuman #jaibajrangbali #ramayan #reels",
+              "teaser": {
+                "start": 7,
+                "length": 38,
+                "banner": "Poori kahani YouTube pe",
+                "crop": {
+                  "w": 608,
+                  "x": 656
+                }
+              },
+              "language": "hi",
+              "categoryId": "27"
+            }
+          },
+          "look": {
+            "value": null
+          }
+        },
+        {
+          "n": 6,
+          "date": {
+            "error": "ebs-season-long: post 6 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 6 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 6 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 6 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #6: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #6: no season planned"
+          }
+        },
+        {
+          "n": 7,
+          "date": {
+            "error": "ebs-season-long: post 7 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 7 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 7 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 7 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #7: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #7: no season planned"
+          }
+        },
+        {
+          "n": 8,
+          "date": {
+            "error": "ebs-season-long: post 8 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 8 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 8 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 8 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #8: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #8: no season planned"
+          }
+        },
+        {
+          "n": 9,
+          "date": {
+            "error": "ebs-season-long: post 9 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 9 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 9 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 9 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #9: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #9: no season planned"
+          }
+        },
+        {
+          "n": 10,
+          "date": {
+            "error": "ebs-season-long: post 10 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 10 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 10 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 10 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #10: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #10: no season planned"
+          }
+        },
+        {
+          "n": 11,
+          "date": {
+            "error": "ebs-season-long: post 11 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 11 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 11 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 11 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #11: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #11: no season planned"
+          }
+        },
+        {
+          "n": 12,
+          "date": {
+            "error": "ebs-season-long: post 12 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 12 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 12 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 12 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #12: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #12: no season planned"
+          }
+        },
+        {
+          "n": 13,
+          "date": {
+            "error": "ebs-season-long: post 13 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 13 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 13 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 13 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #13: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #13: no season planned"
+          }
+        },
+        {
+          "n": 14,
+          "date": {
+            "error": "ebs-season-long: post 14 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 14 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 14 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 14 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #14: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #14: no season planned"
+          }
+        },
+        {
+          "n": 15,
+          "date": {
+            "error": "ebs-season-long: post 15 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 15 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 15 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 15 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #15: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #15: no season planned"
+          }
+        },
+        {
+          "n": 16,
+          "date": {
+            "error": "ebs-season-long: post 16 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 16 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 16 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 16 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #16: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #16: no season planned"
+          }
+        },
+        {
+          "n": 17,
+          "date": {
+            "error": "ebs-season-long: post 17 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 17 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 17 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 17 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #17: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #17: no season planned"
+          }
+        },
+        {
+          "n": 18,
+          "date": {
+            "error": "ebs-season-long: post 18 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 18 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 18 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 18 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #18: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #18: no season planned"
+          }
+        },
+        {
+          "n": 19,
+          "date": {
+            "error": "ebs-season-long: post 19 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 19 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 19 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 19 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #19: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #19: no season planned"
+          }
+        },
+        {
+          "n": 20,
+          "date": {
+            "error": "ebs-season-long: post 20 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 20 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 20 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 20 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #20: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #20: no season planned"
+          }
+        },
+        {
+          "n": 21,
+          "date": {
+            "error": "ebs-season-long: post 21 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 21 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 21 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 21 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #21: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #21: no season planned"
+          }
+        },
+        {
+          "n": 22,
+          "date": {
+            "error": "ebs-season-long: post 22 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 22 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 22 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 22 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #22: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #22: no season planned"
+          }
+        },
+        {
+          "n": 23,
+          "date": {
+            "error": "ebs-season-long: post 23 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 23 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 23 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 23 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #23: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #23: no season planned"
+          }
+        },
+        {
+          "n": 24,
+          "date": {
+            "error": "ebs-season-long: post 24 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 24 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 24 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 24 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #24: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #24: no season planned"
+          }
+        },
+        {
+          "n": 25,
+          "date": {
+            "error": "ebs-season-long: post 25 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 25 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 25 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 25 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #25: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #25: no season planned"
+          }
+        },
+        {
+          "n": 26,
+          "date": {
+            "error": "ebs-season-long: post 26 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 26 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 26 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 26 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #26: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #26: no season planned"
+          }
+        },
+        {
+          "n": 27,
+          "date": {
+            "error": "ebs-season-long: post 27 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 27 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 27 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 27 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #27: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #27: no season planned"
+          }
+        },
+        {
+          "n": 28,
+          "date": {
+            "error": "ebs-season-long: post 28 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 28 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 28 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 28 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #28: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #28: no season planned"
+          }
+        },
+        {
+          "n": 29,
+          "date": {
+            "error": "ebs-season-long: post 29 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 29 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 29 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 29 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #29: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #29: no season planned"
+          }
+        },
+        {
+          "n": 30,
+          "date": {
+            "error": "ebs-season-long: post 30 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 30 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 30 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 30 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #30: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #30: no season planned"
+          }
+        },
+        {
+          "n": 31,
+          "date": {
+            "error": "ebs-season-long: post 31 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 31 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 31 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 31 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #31: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #31: no season planned"
+          }
+        },
+        {
+          "n": 32,
+          "date": {
+            "error": "ebs-season-long: post 32 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 32 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 32 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 32 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #32: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #32: no season planned"
+          }
+        },
+        {
+          "n": 33,
+          "date": {
+            "error": "ebs-season-long: post 33 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 33 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 33 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 33 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #33: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #33: no season planned"
+          }
+        },
+        {
+          "n": 34,
+          "date": {
+            "error": "ebs-season-long: post 34 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 34 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 34 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 34 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #34: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #34: no season planned"
+          }
+        },
+        {
+          "n": 35,
+          "date": {
+            "error": "ebs-season-long: post 35 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 35 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 35 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 35 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #35: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #35: no season planned"
+          }
+        },
+        {
+          "n": 36,
+          "date": {
+            "error": "ebs-season-long: post 36 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 36 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 36 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 36 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #36: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #36: no season planned"
+          }
+        },
+        {
+          "n": 37,
+          "date": {
+            "error": "ebs-season-long: post 37 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 37 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 37 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 37 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #37: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #37: no season planned"
+          }
+        },
+        {
+          "n": 38,
+          "date": {
+            "error": "ebs-season-long: post 38 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 38 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 38 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 38 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #38: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #38: no season planned"
+          }
+        },
+        {
+          "n": 39,
+          "date": {
+            "error": "ebs-season-long: post 39 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 39 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 39 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 39 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #39: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #39: no season planned"
+          }
+        },
+        {
+          "n": 40,
+          "date": {
+            "error": "ebs-season-long: post 40 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 40 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 40 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 40 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #40: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #40: no season planned"
+          }
+        },
+        {
+          "n": 41,
+          "date": {
+            "error": "ebs-season-long: post 41 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 41 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 41 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 41 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #41: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #41: no season planned"
+          }
+        },
+        {
+          "n": 42,
+          "date": {
+            "error": "ebs-season-long: post 42 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 42 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 42 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 42 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #42: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #42: no season planned"
+          }
+        },
+        {
+          "n": 43,
+          "date": {
+            "error": "ebs-season-long: post 43 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 43 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 43 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 43 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #43: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #43: no season planned"
+          }
+        },
+        {
+          "n": 44,
+          "date": {
+            "error": "ebs-season-long: post 44 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 44 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 44 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 44 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #44: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #44: no season planned"
+          }
+        },
+        {
+          "n": 45,
+          "date": {
+            "error": "ebs-season-long: post 45 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 45 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 45 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 45 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #45: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #45: no season planned"
+          }
+        },
+        {
+          "n": 46,
+          "date": {
+            "error": "ebs-season-long: post 46 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 46 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 46 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 46 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #46: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #46: no season planned"
+          }
+        },
+        {
+          "n": 47,
+          "date": {
+            "error": "ebs-season-long: post 47 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 47 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 47 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 47 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #47: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #47: no season planned"
+          }
+        },
+        {
+          "n": 48,
+          "date": {
+            "error": "ebs-season-long: post 48 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 48 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 48 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 48 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #48: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #48: no season planned"
+          }
+        },
+        {
+          "n": 49,
+          "date": {
+            "error": "ebs-season-long: post 49 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 49 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 49 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 49 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #49: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #49: no season planned"
+          }
+        },
+        {
+          "n": 50,
+          "date": {
+            "error": "ebs-season-long: post 50 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 50 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 50 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 50 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #50: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #50: no season planned"
+          }
+        },
+        {
+          "n": 51,
+          "date": {
+            "error": "ebs-season-long: post 51 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 51 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 51 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 51 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #51: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #51: no season planned"
+          }
+        },
+        {
+          "n": 52,
+          "date": {
+            "error": "ebs-season-long: post 52 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 52 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 52 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 52 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #52: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #52: no season planned"
+          }
+        },
+        {
+          "n": 53,
+          "date": {
+            "error": "ebs-season-long: post 53 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 53 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 53 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 53 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #53: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #53: no season planned"
+          }
+        },
+        {
+          "n": 54,
+          "date": {
+            "error": "ebs-season-long: post 54 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 54 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 54 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 54 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #54: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #54: no season planned"
+          }
+        },
+        {
+          "n": 55,
+          "date": {
+            "error": "ebs-season-long: post 55 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 55 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 55 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 55 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #55: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #55: no season planned"
+          }
+        },
+        {
+          "n": 56,
+          "date": {
+            "error": "ebs-season-long: post 56 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 56 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 56 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 56 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #56: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #56: no season planned"
+          }
+        },
+        {
+          "n": 57,
+          "date": {
+            "error": "ebs-season-long: post 57 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 57 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 57 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 57 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #57: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #57: no season planned"
+          }
+        },
+        {
+          "n": 58,
+          "date": {
+            "error": "ebs-season-long: post 58 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 58 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 58 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 58 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #58: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #58: no season planned"
+          }
+        },
+        {
+          "n": 59,
+          "date": {
+            "error": "ebs-season-long: post 59 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 59 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 59 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 59 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #59: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #59: no season planned"
+          }
+        },
+        {
+          "n": 60,
+          "date": {
+            "error": "ebs-season-long: post 60 out of range"
+          },
+          "dayNumber": {
+            "error": "ebs-season-long: post 60 out of range"
+          },
+          "postNumber": {
+            "error": "ebs-season-long: post 60 out of range"
+          },
+          "slotTimeISO": {
+            "error": "ebs-season-long: post 60 out of range"
+          },
+          "meta": {
+            "error": "EpicBharatSaga long #60: no season planned"
+          },
+          "look": {
+            "error": "EpicBharatSaga long #60: no season planned"
+          }
+        }
+      ]
+    }
+  ]
+}
