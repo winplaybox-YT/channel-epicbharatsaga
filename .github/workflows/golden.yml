@@ -23,6 +23,7 @@ jobs:
       - run: ./scripts/golden.sh
         env:
           PUBLISH_MODE: dry
+          START_EPICBHARATSAGA: "2026-11-13"
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
