@@ -3,6 +3,7 @@ const { writeFileSync } = require("node:fs");
 const { createRequire } = require("node:module");
 const path = require("node:path");
 const sha = require("../../versions.json")["remotion-live"];
+process.env.START_EPICBHARATSAGA ||= "2026-11-13";
 const repo = path.resolve(process.argv[2] ?? path.join(__dirname, "../../.private/remotion"));
 const git = (...args) => execFileSync("git", ["-C", repo, ...args], { encoding: "utf8" }).trim();
 if (git("rev-parse", "HEAD") !== sha || git("status", "--porcelain", "--untracked-files=no")) {

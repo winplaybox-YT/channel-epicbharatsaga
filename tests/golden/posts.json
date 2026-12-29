@@ -7,7 +7,7 @@
         {
           "n": 1,
           "date": {
-            "value": "2026-11-10"
+            "value": "2026-11-13"
           },
           "dayNumber": {
             "value": 1
@@ -16,7 +16,7 @@
             "value": 1
           },
           "slotTimeISO": {
-            "value": "2026-11-10T13:30:00.000Z"
+            "value": "2026-11-13T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -44,7 +44,7 @@
         {
           "n": 2,
           "date": {
-            "value": "2026-11-11"
+            "value": "2026-11-14"
           },
           "dayNumber": {
             "value": 2
@@ -53,7 +53,7 @@
             "value": 2
           },
           "slotTimeISO": {
-            "value": "2026-11-11T13:30:00.000Z"
+            "value": "2026-11-14T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -81,7 +81,7 @@
         {
           "n": 3,
           "date": {
-            "value": "2026-11-12"
+            "value": "2026-11-15"
           },
           "dayNumber": {
             "value": 3
@@ -90,7 +90,7 @@
             "value": 3
           },
           "slotTimeISO": {
-            "value": "2026-11-12T13:30:00.000Z"
+            "value": "2026-11-15T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -118,7 +118,7 @@
         {
           "n": 4,
           "date": {
-            "value": "2026-11-13"
+            "value": "2026-11-16"
           },
           "dayNumber": {
             "value": 4
@@ -127,7 +127,7 @@
             "value": 4
           },
           "slotTimeISO": {
-            "value": "2026-11-13T13:30:00.000Z"
+            "value": "2026-11-16T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -155,7 +155,7 @@
         {
           "n": 5,
           "date": {
-            "value": "2026-11-14"
+            "value": "2026-11-17"
           },
           "dayNumber": {
             "value": 5
@@ -164,7 +164,7 @@
             "value": 5
           },
           "slotTimeISO": {
-            "value": "2026-11-14T13:30:00.000Z"
+            "value": "2026-11-17T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -192,7 +192,7 @@
         {
           "n": 6,
           "date": {
-            "value": "2026-11-15"
+            "value": "2026-11-18"
           },
           "dayNumber": {
             "value": 6
@@ -201,7 +201,7 @@
             "value": 6
           },
           "slotTimeISO": {
-            "value": "2026-11-15T13:30:00.000Z"
+            "value": "2026-11-18T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -229,7 +229,7 @@
         {
           "n": 7,
           "date": {
-            "value": "2026-11-16"
+            "value": "2026-11-19"
           },
           "dayNumber": {
             "value": 7
@@ -238,7 +238,7 @@
             "value": 7
           },
           "slotTimeISO": {
-            "value": "2026-11-16T13:30:00.000Z"
+            "value": "2026-11-19T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -266,7 +266,7 @@
         {
           "n": 8,
           "date": {
-            "value": "2026-11-17"
+            "value": "2026-11-20"
           },
           "dayNumber": {
             "value": 8
@@ -275,7 +275,7 @@
             "value": 8
           },
           "slotTimeISO": {
-            "value": "2026-11-17T13:30:00.000Z"
+            "value": "2026-11-20T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -303,7 +303,7 @@
         {
           "n": 9,
           "date": {
-            "value": "2026-11-18"
+            "value": "2026-11-21"
           },
           "dayNumber": {
             "value": 9
@@ -312,7 +312,7 @@
             "value": 9
           },
           "slotTimeISO": {
-            "value": "2026-11-18T13:30:00.000Z"
+            "value": "2026-11-21T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -340,7 +340,7 @@
         {
           "n": 10,
           "date": {
-            "value": "2026-11-19"
+            "value": "2026-11-22"
           },
           "dayNumber": {
             "value": 10
@@ -349,7 +349,7 @@
             "value": 10
           },
           "slotTimeISO": {
-            "value": "2026-11-19T13:30:00.000Z"
+            "value": "2026-11-22T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -371,13 +371,13 @@
             }
           },
           "look": {
-            "value": null
+            "value": "temple-mural"
           }
         },
         {
           "n": 11,
           "date": {
-            "value": "2026-11-20"
+            "value": "2026-11-23"
           },
           "dayNumber": {
             "value": 11
@@ -386,7 +386,7 @@
             "value": 11
           },
           "slotTimeISO": {
-            "value": "2026-11-20T13:30:00.000Z"
+            "value": "2026-11-23T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -408,13 +408,13 @@
             }
           },
           "look": {
-            "value": null
+            "value": "tanjore-gold"
           }
         },
         {
           "n": 12,
           "date": {
-            "value": "2026-11-21"
+            "value": "2026-11-24"
           },
           "dayNumber": {
             "value": 12
@@ -423,7 +423,7 @@
             "value": 12
           },
           "slotTimeISO": {
-            "value": "2026-11-21T13:30:00.000Z"
+            "value": "2026-11-24T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -445,13 +445,13 @@
             }
           },
           "look": {
-            "value": null
+            "value": "kalighat-pat"
           }
         },
         {
           "n": 13,
           "date": {
-            "value": "2026-11-22"
+            "value": "2026-11-25"
           },
           "dayNumber": {
             "value": 13
@@ -460,7 +460,7 @@
             "value": 13
           },
           "slotTimeISO": {
-            "value": "2026-11-22T13:30:00.000Z"
+            "value": "2026-11-25T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -488,7 +488,7 @@
         {
           "n": 14,
           "date": {
-            "value": "2026-11-23"
+            "value": "2026-11-26"
           },
           "dayNumber": {
             "value": 14
@@ -497,7 +497,7 @@
             "value": 14
           },
           "slotTimeISO": {
-            "value": "2026-11-23T13:30:00.000Z"
+            "value": "2026-11-26T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -525,7 +525,7 @@
         {
           "n": 15,
           "date": {
-            "value": "2026-11-24"
+            "value": "2026-11-27"
           },
           "dayNumber": {
             "value": 15
@@ -534,7 +534,7 @@
             "value": 15
           },
           "slotTimeISO": {
-            "value": "2026-11-24T13:30:00.000Z"
+            "value": "2026-11-27T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -562,7 +562,7 @@
         {
           "n": 16,
           "date": {
-            "value": "2026-11-25"
+            "value": "2026-11-28"
           },
           "dayNumber": {
             "value": 16
@@ -571,7 +571,7 @@
             "value": 16
           },
           "slotTimeISO": {
-            "value": "2026-11-25T13:30:00.000Z"
+            "value": "2026-11-28T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -599,7 +599,7 @@
         {
           "n": 17,
           "date": {
-            "value": "2026-11-26"
+            "value": "2026-11-29"
           },
           "dayNumber": {
             "value": 17
@@ -608,7 +608,7 @@
             "value": 17
           },
           "slotTimeISO": {
-            "value": "2026-11-26T13:30:00.000Z"
+            "value": "2026-11-29T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -636,7 +636,7 @@
         {
           "n": 18,
           "date": {
-            "value": "2026-11-27"
+            "value": "2026-11-30"
           },
           "dayNumber": {
             "value": 18
@@ -645,7 +645,7 @@
             "value": 18
           },
           "slotTimeISO": {
-            "value": "2026-11-27T13:30:00.000Z"
+            "value": "2026-11-30T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -673,7 +673,7 @@
         {
           "n": 19,
           "date": {
-            "value": "2026-11-28"
+            "value": "2026-12-01"
           },
           "dayNumber": {
             "value": 19
@@ -682,7 +682,7 @@
             "value": 19
           },
           "slotTimeISO": {
-            "value": "2026-11-28T13:30:00.000Z"
+            "value": "2026-12-01T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -710,7 +710,7 @@
         {
           "n": 20,
           "date": {
-            "value": "2026-11-29"
+            "value": "2026-12-02"
           },
           "dayNumber": {
             "value": 20
@@ -719,7 +719,7 @@
             "value": 20
           },
           "slotTimeISO": {
-            "value": "2026-11-29T13:30:00.000Z"
+            "value": "2026-12-02T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -747,7 +747,7 @@
         {
           "n": 21,
           "date": {
-            "value": "2026-11-30"
+            "value": "2026-12-03"
           },
           "dayNumber": {
             "value": 21
@@ -756,7 +756,7 @@
             "value": 21
           },
           "slotTimeISO": {
-            "value": "2026-11-30T13:30:00.000Z"
+            "value": "2026-12-03T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -784,7 +784,7 @@
         {
           "n": 22,
           "date": {
-            "value": "2026-12-01"
+            "value": "2026-12-04"
           },
           "dayNumber": {
             "value": 22
@@ -793,7 +793,7 @@
             "value": 22
           },
           "slotTimeISO": {
-            "value": "2026-12-01T13:30:00.000Z"
+            "value": "2026-12-04T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -821,7 +821,7 @@
         {
           "n": 23,
           "date": {
-            "value": "2026-12-02"
+            "value": "2026-12-05"
           },
           "dayNumber": {
             "value": 23
@@ -830,7 +830,7 @@
             "value": 23
           },
           "slotTimeISO": {
-            "value": "2026-12-02T13:30:00.000Z"
+            "value": "2026-12-05T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -858,7 +858,7 @@
         {
           "n": 24,
           "date": {
-            "value": "2026-12-03"
+            "value": "2026-12-06"
           },
           "dayNumber": {
             "value": 24
@@ -867,7 +867,7 @@
             "value": 24
           },
           "slotTimeISO": {
-            "value": "2026-12-03T13:30:00.000Z"
+            "value": "2026-12-06T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -895,7 +895,7 @@
         {
           "n": 25,
           "date": {
-            "value": "2026-12-04"
+            "value": "2026-12-07"
           },
           "dayNumber": {
             "value": 25
@@ -904,7 +904,7 @@
             "value": 25
           },
           "slotTimeISO": {
-            "value": "2026-12-04T13:30:00.000Z"
+            "value": "2026-12-07T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -932,7 +932,7 @@
         {
           "n": 26,
           "date": {
-            "value": "2026-12-05"
+            "value": "2026-12-08"
           },
           "dayNumber": {
             "value": 26
@@ -941,7 +941,7 @@
             "value": 26
           },
           "slotTimeISO": {
-            "value": "2026-12-05T13:30:00.000Z"
+            "value": "2026-12-08T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -969,7 +969,7 @@
         {
           "n": 27,
           "date": {
-            "value": "2026-12-06"
+            "value": "2026-12-09"
           },
           "dayNumber": {
             "value": 27
@@ -978,7 +978,7 @@
             "value": 27
           },
           "slotTimeISO": {
-            "value": "2026-12-06T13:30:00.000Z"
+            "value": "2026-12-09T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1006,7 +1006,7 @@
         {
           "n": 28,
           "date": {
-            "value": "2026-12-07"
+            "value": "2026-12-10"
           },
           "dayNumber": {
             "value": 28
@@ -1015,7 +1015,7 @@
             "value": 28
           },
           "slotTimeISO": {
-            "value": "2026-12-07T13:30:00.000Z"
+            "value": "2026-12-10T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1043,7 +1043,7 @@
         {
           "n": 29,
           "date": {
-            "value": "2026-12-08"
+            "value": "2026-12-11"
           },
           "dayNumber": {
             "value": 29
@@ -1052,7 +1052,7 @@
             "value": 29
           },
           "slotTimeISO": {
-            "value": "2026-12-08T13:30:00.000Z"
+            "value": "2026-12-11T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1080,7 +1080,7 @@
         {
           "n": 30,
           "date": {
-            "value": "2026-12-09"
+            "value": "2026-12-12"
           },
           "dayNumber": {
             "value": 30
@@ -1089,7 +1089,7 @@
             "value": 30
           },
           "slotTimeISO": {
-            "value": "2026-12-09T13:30:00.000Z"
+            "value": "2026-12-12T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1117,7 +1117,7 @@
         {
           "n": 31,
           "date": {
-            "value": "2026-12-10"
+            "value": "2026-12-13"
           },
           "dayNumber": {
             "value": 31
@@ -1126,7 +1126,7 @@
             "value": 31
           },
           "slotTimeISO": {
-            "value": "2026-12-10T13:30:00.000Z"
+            "value": "2026-12-13T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1154,7 +1154,7 @@
         {
           "n": 32,
           "date": {
-            "value": "2026-12-11"
+            "value": "2026-12-14"
           },
           "dayNumber": {
             "value": 32
@@ -1163,7 +1163,7 @@
             "value": 32
           },
           "slotTimeISO": {
-            "value": "2026-12-11T13:30:00.000Z"
+            "value": "2026-12-14T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1191,7 +1191,7 @@
         {
           "n": 33,
           "date": {
-            "value": "2026-12-12"
+            "value": "2026-12-15"
           },
           "dayNumber": {
             "value": 33
@@ -1200,7 +1200,7 @@
             "value": 33
           },
           "slotTimeISO": {
-            "value": "2026-12-12T13:30:00.000Z"
+            "value": "2026-12-15T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1228,7 +1228,7 @@
         {
           "n": 34,
           "date": {
-            "value": "2026-12-13"
+            "value": "2026-12-16"
           },
           "dayNumber": {
             "value": 34
@@ -1237,7 +1237,7 @@
             "value": 34
           },
           "slotTimeISO": {
-            "value": "2026-12-13T13:30:00.000Z"
+            "value": "2026-12-16T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1265,7 +1265,7 @@
         {
           "n": 35,
           "date": {
-            "value": "2026-12-14"
+            "value": "2026-12-17"
           },
           "dayNumber": {
             "value": 35
@@ -1274,7 +1274,7 @@
             "value": 35
           },
           "slotTimeISO": {
-            "value": "2026-12-14T13:30:00.000Z"
+            "value": "2026-12-17T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1302,7 +1302,7 @@
         {
           "n": 36,
           "date": {
-            "value": "2026-12-15"
+            "value": "2026-12-18"
           },
           "dayNumber": {
             "value": 36
@@ -1311,7 +1311,7 @@
             "value": 36
           },
           "slotTimeISO": {
-            "value": "2026-12-15T13:30:00.000Z"
+            "value": "2026-12-18T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1339,7 +1339,7 @@
         {
           "n": 37,
           "date": {
-            "value": "2026-12-16"
+            "value": "2026-12-19"
           },
           "dayNumber": {
             "value": 37
@@ -1348,7 +1348,7 @@
             "value": 37
           },
           "slotTimeISO": {
-            "value": "2026-12-16T13:30:00.000Z"
+            "value": "2026-12-19T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1376,7 +1376,7 @@
         {
           "n": 38,
           "date": {
-            "value": "2026-12-17"
+            "value": "2026-12-20"
           },
           "dayNumber": {
             "value": 38
@@ -1385,7 +1385,7 @@
             "value": 38
           },
           "slotTimeISO": {
-            "value": "2026-12-17T13:30:00.000Z"
+            "value": "2026-12-20T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1413,7 +1413,7 @@
         {
           "n": 39,
           "date": {
-            "value": "2026-12-18"
+            "value": "2026-12-21"
           },
           "dayNumber": {
             "value": 39
@@ -1422,7 +1422,7 @@
             "value": 39
           },
           "slotTimeISO": {
-            "value": "2026-12-18T13:30:00.000Z"
+            "value": "2026-12-21T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1450,7 +1450,7 @@
         {
           "n": 40,
           "date": {
-            "value": "2026-12-19"
+            "value": "2026-12-22"
           },
           "dayNumber": {
             "value": 40
@@ -1459,7 +1459,7 @@
             "value": 40
           },
           "slotTimeISO": {
-            "value": "2026-12-19T13:30:00.000Z"
+            "value": "2026-12-22T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1487,7 +1487,7 @@
         {
           "n": 41,
           "date": {
-            "value": "2026-12-20"
+            "value": "2026-12-23"
           },
           "dayNumber": {
             "value": 41
@@ -1496,7 +1496,7 @@
             "value": 41
           },
           "slotTimeISO": {
-            "value": "2026-12-20T13:30:00.000Z"
+            "value": "2026-12-23T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1524,7 +1524,7 @@
         {
           "n": 42,
           "date": {
-            "value": "2026-12-21"
+            "value": "2026-12-24"
           },
           "dayNumber": {
             "value": 42
@@ -1533,7 +1533,7 @@
             "value": 42
           },
           "slotTimeISO": {
-            "value": "2026-12-21T13:30:00.000Z"
+            "value": "2026-12-24T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1561,7 +1561,7 @@
         {
           "n": 43,
           "date": {
-            "value": "2026-12-22"
+            "value": "2026-12-25"
           },
           "dayNumber": {
             "value": 43
@@ -1570,7 +1570,7 @@
             "value": 43
           },
           "slotTimeISO": {
-            "value": "2026-12-22T13:30:00.000Z"
+            "value": "2026-12-25T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1598,7 +1598,7 @@
         {
           "n": 44,
           "date": {
-            "value": "2026-12-23"
+            "value": "2026-12-26"
           },
           "dayNumber": {
             "value": 44
@@ -1607,7 +1607,7 @@
             "value": 44
           },
           "slotTimeISO": {
-            "value": "2026-12-23T13:30:00.000Z"
+            "value": "2026-12-26T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1635,7 +1635,7 @@
         {
           "n": 45,
           "date": {
-            "value": "2026-12-24"
+            "value": "2026-12-27"
           },
           "dayNumber": {
             "value": 45
@@ -1644,7 +1644,7 @@
             "value": 45
           },
           "slotTimeISO": {
-            "value": "2026-12-24T13:30:00.000Z"
+            "value": "2026-12-27T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1672,7 +1672,7 @@
         {
           "n": 46,
           "date": {
-            "value": "2026-12-25"
+            "value": "2026-12-28"
           },
           "dayNumber": {
             "value": 46
@@ -1681,7 +1681,7 @@
             "value": 46
           },
           "slotTimeISO": {
-            "value": "2026-12-25T13:30:00.000Z"
+            "value": "2026-12-28T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1709,7 +1709,7 @@
         {
           "n": 47,
           "date": {
-            "value": "2026-12-26"
+            "value": "2026-12-29"
           },
           "dayNumber": {
             "value": 47
@@ -1718,7 +1718,7 @@
             "value": 47
           },
           "slotTimeISO": {
-            "value": "2026-12-26T13:30:00.000Z"
+            "value": "2026-12-29T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1746,7 +1746,7 @@
         {
           "n": 48,
           "date": {
-            "value": "2026-12-27"
+            "value": "2026-12-30"
           },
           "dayNumber": {
             "value": 48
@@ -1755,7 +1755,7 @@
             "value": 48
           },
           "slotTimeISO": {
-            "value": "2026-12-27T13:30:00.000Z"
+            "value": "2026-12-30T13:30:00.000Z"
           },
           "meta": {
             "value": {
@@ -1783,7 +1783,7 @@
         {
           "n": 49,
           "date": {
-            "value": "2026-12-28"
+            "value": "2026-12-31"
           },
           "dayNumber": {
             "value": 49
@@ -1792,7 +1792,7 @@
             "value": 49
           },
           "slotTimeISO": {
-            "value": "2026-12-28T13:30:00.000Z"
+            "value": "2026-12-31T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP49: no season planned"
@@ -1804,7 +1804,7 @@
         {
           "n": 50,
           "date": {
-            "value": "2026-12-29"
+            "value": "2027-01-01"
           },
           "dayNumber": {
             "value": 50
@@ -1813,7 +1813,7 @@
             "value": 50
           },
           "slotTimeISO": {
-            "value": "2026-12-29T13:30:00.000Z"
+            "value": "2027-01-01T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP50: no season planned"
@@ -1825,7 +1825,7 @@
         {
           "n": 51,
           "date": {
-            "value": "2026-12-30"
+            "value": "2027-01-02"
           },
           "dayNumber": {
             "value": 51
@@ -1834,7 +1834,7 @@
             "value": 51
           },
           "slotTimeISO": {
-            "value": "2026-12-30T13:30:00.000Z"
+            "value": "2027-01-02T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP51: no season planned"
@@ -1846,7 +1846,7 @@
         {
           "n": 52,
           "date": {
-            "value": "2026-12-31"
+            "value": "2027-01-03"
           },
           "dayNumber": {
             "value": 52
@@ -1855,7 +1855,7 @@
             "value": 52
           },
           "slotTimeISO": {
-            "value": "2026-12-31T13:30:00.000Z"
+            "value": "2027-01-03T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP52: no season planned"
@@ -1867,7 +1867,7 @@
         {
           "n": 53,
           "date": {
-            "value": "2027-01-01"
+            "value": "2027-01-04"
           },
           "dayNumber": {
             "value": 53
@@ -1876,7 +1876,7 @@
             "value": 53
           },
           "slotTimeISO": {
-            "value": "2027-01-01T13:30:00.000Z"
+            "value": "2027-01-04T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP53: no season planned"
@@ -1888,7 +1888,7 @@
         {
           "n": 54,
           "date": {
-            "value": "2027-01-02"
+            "value": "2027-01-05"
           },
           "dayNumber": {
             "value": 54
@@ -1897,7 +1897,7 @@
             "value": 54
           },
           "slotTimeISO": {
-            "value": "2027-01-02T13:30:00.000Z"
+            "value": "2027-01-05T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP54: no season planned"
@@ -1909,7 +1909,7 @@
         {
           "n": 55,
           "date": {
-            "value": "2027-01-03"
+            "value": "2027-01-06"
           },
           "dayNumber": {
             "value": 55
@@ -1918,7 +1918,7 @@
             "value": 55
           },
           "slotTimeISO": {
-            "value": "2027-01-03T13:30:00.000Z"
+            "value": "2027-01-06T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP55: no season planned"
@@ -1930,7 +1930,7 @@
         {
           "n": 56,
           "date": {
-            "value": "2027-01-04"
+            "value": "2027-01-07"
           },
           "dayNumber": {
             "value": 56
@@ -1939,7 +1939,7 @@
             "value": 56
           },
           "slotTimeISO": {
-            "value": "2027-01-04T13:30:00.000Z"
+            "value": "2027-01-07T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP56: no season planned"
@@ -1951,7 +1951,7 @@
         {
           "n": 57,
           "date": {
-            "value": "2027-01-05"
+            "value": "2027-01-08"
           },
           "dayNumber": {
             "value": 57
@@ -1960,7 +1960,7 @@
             "value": 57
           },
           "slotTimeISO": {
-            "value": "2027-01-05T13:30:00.000Z"
+            "value": "2027-01-08T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP57: no season planned"
@@ -1972,7 +1972,7 @@
         {
           "n": 58,
           "date": {
-            "value": "2027-01-06"
+            "value": "2027-01-09"
           },
           "dayNumber": {
             "value": 58
@@ -1981,7 +1981,7 @@
             "value": 58
           },
           "slotTimeISO": {
-            "value": "2027-01-06T13:30:00.000Z"
+            "value": "2027-01-09T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP58: no season planned"
@@ -1993,7 +1993,7 @@
         {
           "n": 59,
           "date": {
-            "value": "2027-01-07"
+            "value": "2027-01-10"
           },
           "dayNumber": {
             "value": 59
@@ -2002,7 +2002,7 @@
             "value": 59
           },
           "slotTimeISO": {
-            "value": "2027-01-07T13:30:00.000Z"
+            "value": "2027-01-10T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP59: no season planned"
@@ -2014,7 +2014,7 @@
         {
           "n": 60,
           "date": {
-            "value": "2027-01-08"
+            "value": "2027-01-11"
           },
           "dayNumber": {
             "value": 60
@@ -2023,7 +2023,7 @@
             "value": 60
           },
           "slotTimeISO": {
-            "value": "2027-01-08T13:30:00.000Z"
+            "value": "2027-01-11T13:30:00.000Z"
           },
           "meta": {
             "error": "EpicBharatSaga EP60: no season planned"

@@ -2,7 +2,7 @@ export const CHANNEL_IDS = ["epicbharatsaga", "ebs-season-long"] as const;
 export type ChannelId = (typeof CHANNEL_IDS)[number];
 export const CHANNEL: ChannelId = "epicbharatsaga";
 export const WEEKLY: ChannelId = "ebs-season-long";
-export const START_DATE = "2026-11-10";
+export const START_DATE = "2026-11-13";
 const DAY_MS = 86_400_000;
 const addDays = (date: string, k: number) => new Date(Date.parse(`${date}T00:00:00Z`) + k * DAY_MS).toISOString().slice(0, 10);
 const SEASON_DATES = ["2026-11-15", "2026-11-29", "2026-12-13", "2026-12-20", "2027-01-03"];
